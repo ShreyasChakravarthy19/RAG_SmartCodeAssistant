@@ -1,0 +1,70 @@
+# Neo4j Configuration
+neo4j:
+  uri: "bolt://localhost:7687"
+  username: "neo4j"
+  password: "password123"
+  database: "neo4j"
+
+# LLM Configuration
+llm:
+  provider: "groq"
+  
+  github:
+    api_key: ""  # Set via GITHUB_TOKEN environment variable
+    base_url: "https://models.inference.ai.azure.com"
+    model: "gpt-4o-mini"
+  
+  groq:
+    api_key: ""  # Set via GROQ_API_KEY environment variable
+    model: "llama-3.3-70b-versatile"
+  
+  openai:
+    api_key: ""
+    model: "gpt-4"
+  
+  anthropic:
+    api_key: ""
+    model: "claude-3-5-sonnet-20241022"
+
+# Spark Configuration
+spark:
+  app_name: "SmartCodeAssistant"
+  driver_memory: "2g"
+
+# Repository Settings
+repository:
+  clone_dir: "./data/repositories"
+  max_file_size_mb: 5
+  supported_extensions:
+    - ".py"
+    - ".java"
+    - ".js"
+    - ".ts"
+    - ".tsx"
+    - ".jsx"
+    - ".cpp"
+    - ".c"
+    - ".h"
+    - ".cs"
+    - ".go"
+    - ".rb"
+    - ".php"
+  doc_extensions:
+    - ".md"
+    - ".txt"
+    - ".rst"
+
+# Extraction Settings
+extraction:
+  batch_size: 100
+  max_retries: 3
+
+# Query Settings
+query:
+  max_results: 10
+  enable_caching: true
+
+# Logging
+logging:
+  level: "INFO"
+  rotation: "500 MB"

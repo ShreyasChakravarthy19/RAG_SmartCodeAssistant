@@ -39,7 +39,7 @@ env/
 *.log
 logs/
 
-# Data directories (repositories cloned during ingestion)
+# Data directories
 data/
 data/repositories/
 
@@ -60,3 +60,8 @@ Thumbs.db
 .streamlit/
 *.pyc
 .pytest_cache/
+
+# Environment variables (IMPORTANT!)
+.env
+*.env
+!.env.example
