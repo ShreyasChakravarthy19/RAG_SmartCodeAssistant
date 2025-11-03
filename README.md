@@ -44,7 +44,48 @@ the AuthInterface...
 
 ## 🚀 Quick Start
 
-### 1️⃣ Installation (5 minutes)
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/ShreyasChakravarthy19/RAG_SmartCodeAssistant.git
+   cd RAG_SmartCodeAssistant
+   ```
+
+2. **Install dependencies**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Configure API keys**
+   
+   Create a `.env` file (copy from `.env.example`):
+   ```bash
+   cp .env.example .env
+   ```
+   
+   Edit `.env` and add your API keys:
+   ```bash
+   GROQ_API_KEY=gsk_YOUR_KEY_HERE
+   GITHUB_TOKEN=github_pat_YOUR_TOKEN_HERE
+   ```
+   
+   Get your keys from:
+   - Groq: https://console.groq.com/keys
+   - GitHub: https://github.com/settings/tokens
+
+4. **Start Neo4j**
+   ```bash
+   docker-compose up -d
+   ```
+
+5. **Launch the application**
+   ```bash
+   streamlit run ui/app.py
+   ```
+
+### Execution
+
 ```powershell
 # Automated installation
 powershell -ExecutionPolicy Bypass -File install.ps1
